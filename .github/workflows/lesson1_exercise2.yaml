@@ -1,0 +1,20 @@
+name: "simple Workflow"
+run-name: "simple workflow"
+on:
+  push: 
+    branches: ["main"]
+  pull_request: 
+    branches: ["main"]
+  workflow_dispatch: 
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: "Run a One Line Script"
+        run: echo Hello, World!
+      - name: "Run a Multiline Script"
+        run: |
+          echo Hari Reddy,
+          Lives In Hyderabad.
+  

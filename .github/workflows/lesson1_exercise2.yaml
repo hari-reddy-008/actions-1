@@ -16,5 +16,5 @@ jobs:
       - name: "Run a Multiline Script"
         run: |
           echo Hari Reddy,
-          Lives In Hyderabad.
+          echo Lives In Hyderabad.
   
